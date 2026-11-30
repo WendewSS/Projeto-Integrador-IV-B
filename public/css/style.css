@@ -1,0 +1,12 @@
+.hero-section {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+}
+
+.point-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.point-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}

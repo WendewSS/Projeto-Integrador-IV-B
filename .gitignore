@@ -1,0 +1,13 @@
+# Arquivos sensíveis e logs locais
+.env
+*.log
+
+# Arquivos temporários e do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configurações de editores/IDEs
+.vscode/
+.idea/
+*.swp
